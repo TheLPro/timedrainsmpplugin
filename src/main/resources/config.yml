@@ -1,0 +1,18 @@
+initial-time: 90
+time-adds:
+  passive: 60
+  aggressive: 180
+  other: 30
+  misc: 10
+  player-death: 25.0  # percent of time lost on death
+  player-to-player: 50.0  # percent of victim’s time transferred to killer
+  ender-dragon: 3600
+  wither: 1300
+  warden: 1300
+
+time-item:
+  name: "%time% from %player%" # palceholders: %player%, %time%
+  description:
+    - "This is a physical item that represents"
+    - "%time% given from %player%."
+  material: CLOCK

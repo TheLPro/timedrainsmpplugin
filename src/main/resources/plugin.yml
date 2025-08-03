@@ -1,0 +1,11 @@
+name: TimeDrainSMP
+version: '1.0'
+main: me.thelpro.timeDrainSMP.TimeDrainSMP
+api-version: '1.19'
+permissions:
+  timedrain.give:
+    description: "Admin command to give time"
+    default: op
+commands:
+  timedrain:
+    description: "Main command"
